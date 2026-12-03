@@ -73,13 +73,13 @@ I’m a **full-stack engineer and founder** who turns messy, unstructured ideas 
 
 ## 🏆 GitHub Trophies
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=roiaddicts&theme=dracula&margin-w=15&margin-h=15&no-bg=true&rank=-C,-B,-?&column=-1" />
+  <img src="https://github-trophy-jagratadeb.vercel.app/?username=roiaddicts&theme=dracula&margin-w=15&margin-h=15&no-bg=true&rank=-C,-?&column=-1" />
 </p>
 
 ---
 
 ## 📈 Activity Graph
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=roiaddicts&theme=react-dark&hide_border=true" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=roiaddicts&theme=react-dark&hide_border=true" />
 </p>
 
